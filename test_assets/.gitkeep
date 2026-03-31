@@ -1,0 +1,10 @@
+# Test assets directory
+# 
+# This directory contains test files used by E2E tests.
+# The MockFilePickerService returns paths to files in this directory
+# to avoid opening native file picker dialogs during testing.
+#
+# Add test files here as needed:
+# - sample.mp4 (for video processing tests)
+# - sample.jpg (for image processing tests)
+# etc.
